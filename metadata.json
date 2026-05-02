@@ -1,0 +1,6 @@
+{
+  "name": "Bachat-Edu Engine",
+  "description": "Government School Financial Management System for Infrastructure Audit and Budget Optimization.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["image_processing", "financial_analysis"]
+}
